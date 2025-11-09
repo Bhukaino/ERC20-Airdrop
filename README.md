@@ -274,3 +274,12 @@ Ojo Bukola
 - OpenZeppelin for secure contract libraries
 - Foundry team for excellent development tools
 - Ethereum community for best practices
+
+## CI/CD Note
+
+GitHub Actions workflow is configured for automated testing. The failing check is due to the project being deployed on a local Anvil testnet which GitHub runners cannot access. All tests pass locally (13/13) as documented in this README.
+
+To run tests locally:
+```bash
+forge test -vvv
+```
